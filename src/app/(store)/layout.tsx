@@ -5,7 +5,7 @@ import { NavLinks } from '@/components/layout/nav-links'
 import { SearchBox } from '@/components/layout/search-box'
 import { UserArea } from '@/components/layout/user-area'
 
-const REPO = 'https://github.com/AchrafGarai/epic-games-store-nextjs13-drizzleORM'
+const REPO = 'https://github.com/AchrafGarai/epic-games-store-nextjs'
 
 export default function StoreLayout({ children }: { children: React.ReactNode }) {
   return (
